@@ -4,9 +4,9 @@
 GRPO run on NYT Connections whose every in-sample signal read as mastery, and
 which a one-line data-loader bug had made trivially gameable.
 
-📄 **Paper:** [`tex/tae_submission.pdf`](tex/tae_submission.pdf) (NeurIPS 2026,
-Foundations of LLM Post-Training workshop). Every table in it traces to a file in
-this repo; the map is [below](#artifact-map).
+📄 **Write-up:** [`tex/tae_submission.pdf`](tex/tae_submission.pdf) (submitted to the
+NeurIPS 2026 Foundations of LLM Post-Training workshop; not accepted). Every table in
+it traces to a file in this repo; the map is [below](#artifact-map).
 
 MIT license covers **this repository's code only** — not the puzzle content. See
 [Data provenance](#data-provenance-and-license).
